@@ -1,0 +1,9 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.New.cpp.obj": [
+			"PerModuleInline.gen.cpp.obj",
+			"New.cpp.obj"
+		]
+	}
+}

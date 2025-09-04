@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\vvmyu\\onedrive\\document\\unreal projects\\homework10\\plugins\\temporary\\source\\temporary.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\vvmyu\\onedrive\\document\\unreal projects\\homework10\\intermediate\\build\\win64\\x64\\homework10editor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\vvmyu\\onedrive\\document\\unreal projects\\homework10\\plugins\\temporary\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\temporary\\definitions.temporary.h",
+            "c:\\users\\vvmyu\\onedrive\\document\\unreal projects\\homework10\\plugins\\temporary\\source\\temporary.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

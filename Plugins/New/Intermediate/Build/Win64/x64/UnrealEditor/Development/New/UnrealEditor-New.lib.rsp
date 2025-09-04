@@ -1,0 +1,13 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-New.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:\Users\vvmyu\OneDrive\Document\Unreal Projects\homework10\Intermediate\Build\Win64\x64\homework10Editor\Development\UnrealEd\SharedPCH.UnrealEd.Project.ValApi.Cpp20.h.obj"
+"C:\Users\vvmyu\OneDrive\Document\Unreal Projects\homework10\Plugins\New\Intermediate\Build\Win64\x64\UnrealEditor\Development\New\Module.New.cpp.obj"
+"C:\Users\vvmyu\OneDrive\Document\Unreal Projects\homework10\Plugins\New\Intermediate\Build\Win64\x64\UnrealEditor\Development\New\New.cpp.obj"
+"C:\Users\vvmyu\OneDrive\Document\Unreal Projects\homework10\Plugins\New\Intermediate\Build\Win64\x64\UnrealEditor\Development\New\Default.rc2.res"
+/OUT:"C:\Users\vvmyu\OneDrive\Document\Unreal Projects\homework10\Plugins\New\Intermediate\Build\Win64\x64\UnrealEditor\Development\New\UnrealEditor-New.lib"

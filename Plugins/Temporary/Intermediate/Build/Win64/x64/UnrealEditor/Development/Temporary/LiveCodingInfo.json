@@ -1,0 +1,16 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.Temporary.cpp.obj": [
+			"Temporary.init.gen.cpp.obj",
+			"TemporaryActor.gen.cpp.obj",
+			"Temtem.gen.cpp.obj",
+			"UCharacterData.gen.cpp.obj",
+			"PerModuleInline.gen.cpp.obj",
+			"Temporary.cpp.obj",
+			"TemporaryActor.cpp.obj",
+			"Temtem.cpp.obj",
+			"UCharacterData.cpp.obj"
+		]
+	}
+}

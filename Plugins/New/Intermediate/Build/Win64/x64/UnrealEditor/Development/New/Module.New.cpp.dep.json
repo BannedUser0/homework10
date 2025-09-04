@@ -1,0 +1,15 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\vvmyu\\onedrive\\document\\unreal projects\\homework10\\plugins\\new\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\new\\module.new.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\vvmyu\\onedrive\\document\\unreal projects\\homework10\\intermediate\\build\\win64\\x64\\homework10editor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\vvmyu\\onedrive\\document\\unreal projects\\homework10\\plugins\\new\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\new\\definitions.new.h",
+            "c:\\users\\vvmyu\\onedrive\\document\\unreal projects\\homework10\\plugins\\new\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\new\\permoduleinline.gen.cpp",
+            "c:\\program files\\epic games\\ue_5.5\\engine\\source\\runtime\\core\\public\\hal\\permoduleinline.inl"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

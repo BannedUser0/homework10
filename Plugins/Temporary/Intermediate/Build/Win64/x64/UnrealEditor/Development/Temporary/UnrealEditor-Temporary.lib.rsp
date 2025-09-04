@@ -1,0 +1,16 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-Temporary.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:\Users\vvmyu\OneDrive\Document\Unreal Projects\homework10\Intermediate\Build\Win64\x64\homework10Editor\Development\UnrealEd\SharedPCH.UnrealEd.Project.ValApi.Cpp20.h.obj"
+"C:\Users\vvmyu\OneDrive\Document\Unreal Projects\homework10\Plugins\Temporary\Intermediate\Build\Win64\x64\UnrealEditor\Development\Temporary\Module.Temporary.cpp.obj"
+"C:\Users\vvmyu\OneDrive\Document\Unreal Projects\homework10\Plugins\Temporary\Intermediate\Build\Win64\x64\UnrealEditor\Development\Temporary\Temporary.cpp.obj"
+"C:\Users\vvmyu\OneDrive\Document\Unreal Projects\homework10\Plugins\Temporary\Intermediate\Build\Win64\x64\UnrealEditor\Development\Temporary\TemporaryActor.cpp.obj"
+"C:\Users\vvmyu\OneDrive\Document\Unreal Projects\homework10\Plugins\Temporary\Intermediate\Build\Win64\x64\UnrealEditor\Development\Temporary\Temtem.cpp.obj"
+"C:\Users\vvmyu\OneDrive\Document\Unreal Projects\homework10\Plugins\Temporary\Intermediate\Build\Win64\x64\UnrealEditor\Development\Temporary\UCharacterData.cpp.obj"
+"C:\Users\vvmyu\OneDrive\Document\Unreal Projects\homework10\Plugins\Temporary\Intermediate\Build\Win64\x64\UnrealEditor\Development\Temporary\Default.rc2.res"
+/OUT:"C:\Users\vvmyu\OneDrive\Document\Unreal Projects\homework10\Plugins\Temporary\Intermediate\Build\Win64\x64\UnrealEditor\Development\Temporary\UnrealEditor-Temporary.lib"

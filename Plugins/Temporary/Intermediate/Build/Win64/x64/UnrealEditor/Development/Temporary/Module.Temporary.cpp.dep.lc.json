@@ -1,0 +1,31 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\vvmyu\\onedrive\\document\\unreal projects\\homework10\\plugins\\temporary\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\temporary\\module.temporary.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\vvmyu\\onedrive\\document\\unreal projects\\homework10\\intermediate\\build\\win64\\x64\\homework10editor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\vvmyu\\onedrive\\document\\unreal projects\\homework10\\plugins\\temporary\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\temporary\\definitions.temporary.h",
+            "c:\\users\\vvmyu\\onedrive\\document\\unreal projects\\homework10\\plugins\\temporary\\intermediate\\build\\win64\\unrealeditor\\inc\\temporary\\uht\\temporary.init.gen.cpp",
+            "c:\\users\\vvmyu\\onedrive\\document\\unreal projects\\homework10\\plugins\\temporary\\intermediate\\build\\win64\\unrealeditor\\inc\\temporary\\uht\\temporaryactor.gen.cpp",
+            "c:\\users\\vvmyu\\onedrive\\document\\unreal projects\\homework10\\plugins\\temporary\\source\\temporaryactor.h",
+            "c:\\users\\vvmyu\\onedrive\\document\\unreal projects\\homework10\\plugins\\temporary\\intermediate\\build\\win64\\unrealeditor\\inc\\temporary\\uht\\temporaryactor.generated.h",
+            "c:\\users\\vvmyu\\onedrive\\document\\unreal projects\\homework10\\plugins\\temporary\\intermediate\\build\\win64\\unrealeditor\\inc\\temporary\\uht\\temtem.gen.cpp",
+            "c:\\users\\vvmyu\\onedrive\\document\\unreal projects\\homework10\\plugins\\temporary\\source\\temtem.h",
+            "c:\\users\\vvmyu\\onedrive\\document\\unreal projects\\homework10\\plugins\\temporary\\intermediate\\build\\win64\\unrealeditor\\inc\\temporary\\uht\\temtem.generated.h",
+            "c:\\users\\vvmyu\\onedrive\\document\\unreal projects\\homework10\\plugins\\temporary\\intermediate\\build\\win64\\unrealeditor\\inc\\temporary\\uht\\ucharacterdata.gen.cpp",
+            "c:\\users\\vvmyu\\onedrive\\document\\unreal projects\\homework10\\plugins\\temporary\\source\\ucharacterdata.h",
+            "c:\\program files\\epic games\\ue_5.5\\engine\\source\\runtime\\coreuobject\\public\\uobject\\noexporttypes.h",
+            "c:\\program files\\epic games\\ue_5.5\\engine\\source\\runtime\\coreuobject\\public\\uobject\\propertyaccessutil.h",
+            "c:\\program files\\epic games\\ue_5.5\\engine\\source\\runtime\\coreuobject\\public\\serialization\\testundeclaredscriptstructobjectreferences.h",
+            "c:\\program files\\epic games\\ue_5.5\\engine\\source\\runtime\\core\\public\\math\\unitconversion.h",
+            "c:\\program files\\epic games\\ue_5.5\\engine\\source\\runtime\\core\\public\\math\\unitconversion.inl",
+            "c:\\program files\\epic games\\ue_5.5\\engine\\source\\runtime\\core\\public\\internationalization\\polyglottextdata.h",
+            "c:\\users\\vvmyu\\onedrive\\document\\unreal projects\\homework10\\plugins\\temporary\\intermediate\\build\\win64\\unrealeditor\\inc\\temporary\\uht\\ucharacterdata.generated.h",
+            "c:\\users\\vvmyu\\onedrive\\document\\unreal projects\\homework10\\plugins\\temporary\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\temporary\\permoduleinline.gen.cpp",
+            "c:\\program files\\epic games\\ue_5.5\\engine\\source\\runtime\\core\\public\\hal\\permoduleinline.inl"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
